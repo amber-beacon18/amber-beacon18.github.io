@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一同看官网gtv_一同看gtv多屏互动_一同看影视娱乐</title>
+<meta name="description" content="一同看官网gtv是面向家庭与移动端的影视娱乐平台，提供多屏同步、片单推荐、清晰度自适应与设备互通体验。">
+<meta name="keywords" content="一同看官网gtv,一同看gtv,多屏互动,影视娱乐平台,家庭观影">
+<meta name="theme-color" content="#173f5f">
+<link rel="canonical" href="https://www.yitongkan-gtv.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "一同看官网gtv",
+  "alternateName": "一同看gtv",
+  "url": "https://www.yitongkan-gtv.example/",
+  "description": "一同看官网gtv是面向家庭与移动端的影视娱乐平台，提供多屏同步、片单推荐、清晰度自适应与设备互通体验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "一同看官网gtv",
+    "logo": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=200&q=60"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#173f5f;
+  --brand-2:#1f6f8b;
+  --accent:#e98a3c;
+  --accent-2:#f2c14e;
+  --ink:#14212b;
+  --ink-2:#3d5361;
+  --muted:#6b7c88;
+  --line:#d9e2e8;
+  --bg:#f4f8fb;
+  --bg-2:#eaf2f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,63,95,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-2);color:var(--ink)}
+.wrap{width:min(100% - 2rem,var(--max));margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.1rem;
+  color:var(--brand);letter-spacing:.5px;
+}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;
+  box-shadow:0 6px 14px rgba(31,111,139,.35);
+}
+.logo small{display:block;font-size:.66rem;font-weight:600;color:var(--muted);letter-spacing:1px}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--bg-2);border:1px solid var(--line);
+  color:var(--brand);border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.main-nav a{
+  display:inline-block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-weight:600;font-size:.92rem;text-decoration:none;transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--bg-2);color:var(--brand);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.search-box{display:flex;gap:.4rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .7rem;
+  font-size:.9rem;width:clamp(120px,18vw,210px);color:var(--ink);
+}
+.search-box button{
+  border:0;border-radius:10px;background:var(--brand-2);color:#fff;padding:.45rem .85rem;
+  font-size:.9rem;font-weight:700;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand)}
+.search-hint{
+  flex-basis:100%;font-size:.82rem;color:var(--muted);min-height:0;
+}
+.search-hint.on{color:var(--accent)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(115deg,#12344d 0%,#1c5a78 55%,#2b7f9b 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 55%;height:120%;
+  background:radial-gradient(circle at 30% 30%,rgba(242,193,78,.35),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;font-size:.78rem;letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.5vw,2.7rem);line-height:1.25;margin:.2rem 0 .8rem;font-weight:800}
+.hero h1 span{color:var(--accent-2)}
+.hero p{color:#d7e8f0;margin:.6rem 0 1.4rem;max-width:38em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;padding:.7rem 1.2rem;
+  font-weight:700;font-size:.95rem;border:0;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#1b1206;box-shadow:0 10px 22px rgba(233,138,60,.35)}
+.btn-primary:hover{background:#f59b52;transform:translateY(-2px);text-decoration:none;color:#1b1206}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;color:#fff}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 26px 60px rgba(4,22,34,.45);border:1px solid rgba(255,255,255,.2)}
+.hero-figure img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--accent-2);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#bcd7e4}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.3rem 0 .6rem;line-height:1.3;color:var(--brand)}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:linear-gradient(180deg,#fff,#eef5f9)}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(23,63,95,.16);border-color:#b9d2e2}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e3f0f7,#cde3f0);color:var(--brand);font-size:1.1rem;font-weight:800;
+}
+.card h3{margin:.2rem 0 0;font-size:1.08rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* filter / list */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.media-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.media{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.media:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.media .thumb{position:relative;overflow:hidden}
+.media .thumb img{aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.media:hover .thumb img{transform:scale(1.06)}
+.media .badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(23,63,95,.86);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;font-weight:700;
+}
+.media-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.media-body h3{margin:0;font-size:1.03rem;color:var(--brand)}
+.media-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.meta{display:flex;align-items:center;gap:.8rem;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+.map{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-top:.4rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fff1e3;border-color:var(--accent);color:#b4600f}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.fav-btn.faved{background:#e9f4fa;border-color:var(--brand-2);color:var(--brand)}
+.empty-msg{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* split section */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.8rem);align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.check-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem}
+.check-list li{display:flex;gap:.7rem;align-items:flex-start;color:var(--ink-2);font-size:.95rem}
+.check-list li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;
+  display:grid;place-items:center;font-size:.75rem;font-weight:800;margin-top:.2rem;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;top:-.7rem;left:1rem;background:var(--accent);color:#231503;
+  font-weight:800;font-size:.82rem;border-radius:8px;padding:.15rem .55rem;
+}
+.step h3{margin:.6rem 0 .3rem;font-size:1rem;color:var(--brand)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:700;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--bg-2)}
+.faq-q .plus{transition:transform .25s;color:var(--accent);font-weight:800}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem;display:none}
+.faq-a.open{display:block}
+
+/* subscribe / notice */
+.notice{
+  background:linear-gradient(120deg,#173f5f,#2a7f9d);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:center;
+  box-shadow:0 18px 44px rgba(23,63,95,.28);
+}
+.notice h2{margin:.2rem 0 .6rem;font-size:clamp(1.25rem,2.2vw,1.7rem)}
+.notice p{margin:0;color:#cfe5ef;font-size:.95rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 180px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:12px;padding:.7rem .9rem;font-size:.92rem;
+}
+.form-row input::placeholder{color:#b9d6e3}
+.form-row button{border:0;border-radius:12px;padding:.7rem 1.2rem;background:var(--accent-2);color:#2b1d00;font-weight:800;cursor:pointer;transition:transform .18s}
+.form-row button:hover{transform:translateY(-2px)}
+.form-msg{font-size:.85rem;color:#ffe6c2;margin-top:.6rem;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#0f2c3f;color:#c3d8e3;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer a{color:#c3d8e3;font-size:.9rem;display:inline-block;padding:.15rem 0}
+.site-footer a:hover{color:var(--accent-2)}
+.site-footer p{font-size:.9rem;color:#9cb9c9;margin:.4rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa9b8;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:0 10px 24px rgba(23,63,95,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#12232f;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.share-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.share-row button,.share-row a{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .85rem;font-size:.85rem;
+  font-weight:700;color:var(--brand);cursor:pointer;text-decoration:none;
+}
+.share-row button:hover,.share-row a:hover{border-color:var(--brand-2);background:var(--bg-2);text-decoration:none}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .notice{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{display:none;flex-basis:100%;flex-direction:column;padding:.4rem 0 .6rem;border-top:1px solid var(--line);margin-top:.4rem}
+  .main-nav.open{display:flex}
+  .search-box{order:3;margin-left:0;flex-basis:100%}
+  .search-box input{flex:1 1 auto;width:auto}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="一同看官网gtv 首页">
+      <span class="mark">GTV</span>
+      <span>一同看官网gtv<small>多屏同看 · 家庭娱乐</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#features" class="active">核心能力</a>
+      <a href="#playlist">精选片单</a>
+      <a href="#multi">多屏互动</a>
+      <a href="#guide">上手引导</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与订阅</a>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="片单搜索">
+      <input type="search" id="searchInput" placeholder="搜索片单关键词" aria-label="搜索片单关键词">
+      <button type="submit">搜索</button>
+    </form>
+    <div class="search-hint" id="searchHint" aria-live="polite"></div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">一同看官网gtv · 官方介绍</span>
+        <h1>一同看官网gtv：把客厅、手机与平板连成<span>同一块幕布</span></h1>
+        <p>一同看官网gtv 面向家庭日常观影与碎片化追剧场景，提供账号互通、播放进度同步、清晰度自适应与多设备协同。无论坐在客厅还是通勤途中，同一部作品都能从上次离开的位置继续。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#playlist">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#multi">了解多屏互动</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>4 端</b><span>手机 / 平板 / 电视 / 网页</span></div>
+          <div><b>18 类</b><span>片单分类覆盖全年龄</span></div>
+          <div><b>0.8 秒</b><span>平均起播响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1200&q=70" alt="家庭客厅中的大屏与移动设备同步播放影视内容，体现一同看官网gtv多屏互动体验" width="1200" height="750" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="features" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Core Capabilities</span>
+        <h2>一同看官网gtv 的六项基础能力</h2>
+        <p>平台围绕“看得顺、找得到、接得上”设计体验：从画质、字幕到进度同步，均以家庭共用账号为出发点，让多人共用一套订阅也不互相打扰。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="icon">01</span>
+          <h3>多端进度同步</h3>
+          <p>手机看到一半的剧集，回到客厅打开电视即可续播；播放记录按成员区分，儿童模式与成人模式互不覆盖。</p>
+        </article>
+        <article class="card">
+          <span class="icon">02</span>
+          <h3>清晰度自适应</h3>
+          <p>依据当前带宽自动切换清晰度，弱网环境下优先保障流畅度，网络恢复后无感回到高码率，避免反复手动切换。</p>
+        </article>
+        <article class="card">
+          <span class="icon">03</span>
+          <h3>片单化推荐</h3>
+          <p>以主题片单代替无限下滑，按家庭、假期、通勤等场景组织内容，让挑选过程更快结束，观影更快开始。</p>
+        </article>
+        <article class="card">
+          <span class="icon">04</span>
+          <h3>字幕与音轨</h3>
+          <p>支持多语言字幕与多音轨切换，字幕字号、背景透明度可按个人习惯保存，外接音箱时自动匹配声道输出。</p>
+        </article>
+        <article class="card">
+          <span class="icon">05</span>
+          <h3>投屏与遥控</h3>
+          <p>同一局域网内一键投屏，手机可作为遥控器与弹幕输入板，减少在电视与手机之间来回切换的麻烦。</p>
+        </article>
+        <article class="card">
+          <span class="icon">06</span>
+          <h3>使用时长管理</h3>
+          <p>为家庭成员设置每日观影时长提醒，到点温和提示并给出休息建议，适合有孩子的家庭共同使用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="playlist">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Curated Playlists</span>
+        <h2>精选片单：按场景而非热度挑选</h2>
+        <p>下方片单由编辑按主题整理，可点击标签筛选，也可使用页面上方的搜索框按关键词过滤。喜欢的内容可收藏，收藏状态会保留在当前浏览器。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="片单标签筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="家庭" aria-pressed="false">家庭</button>
+        <button class="chip" data-tag="通勤" aria-pressed="false">通勤</button>
+        <button class="chip" data-tag="纪录片" aria-pressed="false">纪录片</button>
+        <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+        <button class="chip" data-tag="剧集" aria-pressed="false">剧集</button>
+      </div>
+      <div class="media-list" id="mediaList">
+        <article class="media" data-tags="家庭 剧集" data-title="周末客厅故事">
+          <div class="thumb">
+            <span class="badge">家庭 · 剧集</span>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="一同看官网gtv家庭剧集片单《周末客厅故事》的封面氛围图" width="800" height="450" loading="lazy">
+          </div>
+          <div class="media-body">
+            <h3>周末客厅故事</h3>
+            <p>以三代同堂家庭为背景的温和剧集，单集时长约 35 分钟，适合晚饭后全家一起观看，节奏舒缓、对白清晰。</p>
+            <div class="meta"><span>更新至 12 集</span><span>适老友好</span></div>
+            <div class="map">
+              <button class="like-btn" type="button" data-count="128">👍 喜欢 128</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media" data-tags="通勤 剧集" data-title="地铁三十站">
+          <div class="thumb">
+            <span class="badge">通勤 · 剧集</span>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="一同看官网gtv通勤剧集片单《地铁三十站》的都市通勤场景配图" width="800" height="450" loading="lazy">
+          </div>
+          <div class="media-body">
+            <h3>地铁三十站</h3>
+            <p>竖屏微短剧合集，每集 6 到 9 分钟，专为通勤碎片时间设计，支持离线缓存后在地铁无网环境继续播放。</p>
+            <div class="meta"><span>竖屏适配</span><span>可离线</span></div>
+            <div class="map">
+              <button class="like-btn" type="button" data-count="96">👍 喜欢 96</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media" data-tags="纪录片 家庭" data-title="江河的四季">
+          <div class="thumb">
+            <span class="badge">纪录片 · 家庭</span>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="一同看官网gtv纪录片片单《江河的四季》的河流山水自然风光配图" width="800" height="450" loading="lazy">
+          </div>
+          <div class="media-body">
+            <h3>江河的四季</h3>
+            <p>四季轮转视角的生态纪录片，画面细节丰富，支持导演解说音轨，适合作为家庭自然教育素材共同观看。</p>
+            <div class="meta"><span>4K 画质</span><span>导演解说</span></div>
+            <div class="map">
+              <button class="like-btn" type="button" data-count="211">👍 喜欢 211</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media" data-tags="动画 家庭" data-title="小城飞行课">
+          <div class="thumb">
+            <span class="badge">动画 · 家庭</span>
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="一同看官网gtv动画片单《小城飞行课》的飞行与蓝天主题插画风格图" width="800" height="450" loading="lazy">
+          </div>
+          <div class="media-body">
+            <h3>小城飞行课</h3>
+            <p>面向 6 至 12 岁观众的成长动画，讲述小城里一群孩子与飞行模型的故事，每集结尾附科学小知识卡片。</p>
+            <div class="meta"><span>少儿适龄</span><span>知识卡片</span></div>
+            <div class="map">
+              <button class="like-btn" type="button" data-count="174">👍 喜欢 174</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media" data-tags="纪录片 通勤" data-title="夜班城市的灯">
+          <div class="thumb">
+            <span class="badge">纪录片 · 通勤</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="一同看官网gtv城市夜班纪录片片单《夜班城市的灯》的夜间城市灯光配图" width="800" height="450" loading="lazy">
+          </div>
+          <div class="media-body">
+            <h3>夜班城市的灯</h3>
+            <p>记录深夜仍在工作的人群，单集 25 分钟，适合下班路上用耳机观看，字幕与夜间模式经过专门调校。</p>
+            <div class="meta"><span>夜间模式</span><span>耳机优化</span></div>
+            <div class="map">
+              <button class="like-btn" type="button" data-count="83">👍 喜欢 83</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media" data-tags="剧集 动画" data-title="纸上剧场">
+          <div class="thumb">
+            <span class="badge">剧集 · 动画</span>
+            <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=800&q=70" alt="一同看官网gtv动画剧集片单《纸上剧场》的书本与剧场元素配图" width="800" height="450" loading="lazy">
+          </div>
+          <div class="media-body">
+            <h3>纸上剧场</h3>
+            <p>以纸艺动画呈现经典短片，画面节奏克制，适合安静时段观看，支持仅播放音频的收听模式。</p>
+            <div class="meta"><span>纸艺动画</span><span>音频模式</span></div>
+            <div class="map">
+              <button class="like-btn" type="button" data-count="67">👍 喜欢 67</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-msg" id="emptyMsg" hidden>没有找到匹配的片单，换一个关键词试试，例如“家庭”“通勤”或“纪录片”。</div>
+    </div>
+  </section>
+
+  <section id="multi" class="alt">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1000&q=70" alt="用户通过手机遥控投屏到电视，展示一同看官网gtv多屏互动的实际操作场景" width="1000" height="750" loading="lazy">
+      </figure>
+      <div>
+        <div class="sec-head">
+          <span class="kicker">Multi-screen</span>
+          <h2>多屏互动：一块内容，多个成员</h2>
+          <p>一同看官网gtv 把“同看”理解为两层含义：同一部作品在不同设备间连续播放，以及家庭成员在同一片单下各自建立独立口味。</p>
+        </div>
+        <ul class="check-list">
+          <li><span><strong>断点续播：</strong>播放进度精确到秒，切换设备时弹出“从上次位置继续”的提示，一键接续。</span></li>
+          <li><span><strong>设备管理：</strong>可在个人中心查看已登录设备，随时移除陌生终端，避免账号共享带来的困扰。</span></li>
+          <li><span><strong>家庭席位：</strong>一个账号可建立多个观影席位，历史记录、收藏与推荐互不干扰。</span></li>
+          <li><span><strong>投屏协同：</strong>投屏后手机自动切换为遥控面板，音量、进度、字幕调节无需返回播放页。</span></li>
+        </ul>
+        <div class="share-row">
+          <button type="button" id="copyLink">复制本页链接</button>
+          <button type="button" id="shareTip">分享给家人</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Getting Started</span>
+        <h2>四步完成首批观影设置</h2>
+        <p>首次使用一同看官网gtv 时，建议按下面的顺序完成基础设置，后续换设备只需登录同一账号即可继承全部偏好。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>注册并建档</h3>
+          <p>使用手机号完成注册，创建家庭档案，为家中长辈与孩子分别勾选适龄区间。</p>
+        </div>
+        <div class="step">
+          <h3>选择常看类型</h3>
+          <p>在引导页勾选偏好的题材与语种，系统会据此调整首页片单的排序权重。</p>
+        </div>
+        <div class="step">
+          <h3>绑定常用设备</h3>
+          <p>依次登录手机、平板与电视端，确认设备名称，便于后续在个人中心分别管理。</p>
+        </div>
+        <div class="step">
+          <h3>预设播放偏好</h3>
+          <p>设定默认清晰度、字幕语言与音量上限，减少每次开播前的重复调整。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quality" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Quality Notes</span>
+        <h2>画质、码率与流畅度之间的取舍</h2>
+        <p>对于影视娱乐平台来说，清晰度并非越高越好。一同看官网gtv 在播放器中内置了码率监测与缓冲策略，会在观感与稳定之间做动态权衡。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="icon">A</span>
+          <h3>缓冲优先策略</h3>
+          <p>开局前预留少量本地缓冲，牺牲极短等待换取更少的中途卡顿，在公共网络环境下效果更明显。</p>
+        </article>
+        <article class="card">
+          <span class="icon">B</span>
+          <h3>动态码率梯度</h3>
+          <p>提供多档码率梯度而非简单三档切换，网络波动时逐级过渡，画面不会出现突兀的质量跳跃。</p>
+        </article>
+        <article class="card">
+          <span class="icon">C</span>
+          <h3>夜间护眼模式</h3>
+          <p>低亮度场景下自动降低蓝色占比并微调对比度，长时间观看时减轻视觉负担。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于一同看官网gtv 的常见问题</h2>
+        <p>以下问题来自用户反馈的高频疑问，点击问题即可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">同一账号可以在几台设备上同时观看？<span class="plus">+</span></button>
+          <div class="faq-a">家庭套餐支持在家用网络下的多设备同时播放，具体并发数量以套餐说明为准。若在公共网络出现异常登录提示，建议在个人中心核对设备列表并移除不常用终端。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么换设备后没有立即续播？<span class="plus">+</span></button>
+          <div class="faq-a">播放进度同步通常在数秒内完成。若刚退出播放就切到另一台设备，可能读取到的是上一次写入的记录，稍等片刻或手动下拉刷新播放历史即可。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞数据保存在哪里？<span class="plus">+</span></button>
+          <div class="faq-a">登录账号的收藏与点赞会随账号同步；未登录状态下在网页上操作时，状态会临时保存在当前浏览器，清理浏览器数据后需重新标记。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何为家中孩子设置观影时长提醒？<span class="plus">+</span></button>
+          <div class="faq-a">在家庭档案中为儿童席位开启时长管理，设定每日可用分钟数。到达上限时会显示休息提示并暂停播放，家长可在同一设备上输入校验码继续。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单多久更新一次？<span class="plus">+</span></button>
+          <div class="faq-a">主题片单按周更新，节假日前会推出对应专题。片单中的作品若下架，会在原位置保留说明文字，方便用户了解变更原因。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="notice">
+        <div>
+          <h2>订阅一同看官网gtv 的更新动态</h2>
+          <p>留下邮箱，我们会在新片单上线、功能更新与观看时长管理调整时发送简要通知。每封邮件都包含退订链接，可随时取消。</p>
+        </div>
+        <form id="subscribeForm" novalidate>
+          <div class="form-row">
+            <input type="email" id="emailInput" placeholder="your@email.com" aria-label="电子邮箱地址" required>
+            <button type="submit">订阅通知</button>
+          </div>
+          <div class="form-msg" id="formMsg" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>一同看官网gtv</h4>
+      <p>面向家庭与移动端场景的影视娱乐平台，专注多屏同步、片单推荐与舒适的观看体验。本页内容用于介绍产品能力与片单组织方式。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <a href="#features">核心能力</a><br>
+      <a href="#playlist">精选片单</a><br>
+      <a href="#multi">多屏互动</a><br>
+      <a href="#guide">上手引导</a>
+    </div>
+    <div>
+      <h4>帮助支持</h4>
+      <a href="#faq">常见问题</a><br>
+      <a href="#quality">画质说明</a><br>
+      <a href="#contact">订阅通知</a><br>
+      <a href="#top">返回顶部</a>
+    </div>
+    <div>
+      <h4>使用建议</h4>
+      <a href="#playlist">按场景挑片单</a><br>
+      <a href="#multi">管理登录设备</a><br>
+      <a href="#guide">预设播放偏好</a><br>
+      <a href="#faq">家庭时长提醒</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 一同看官网gtv · 影视娱乐与多屏互动体验</span>
+    <span>页面更新时间：2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  // 标签筛选
+  var chips = document.querySelectorAll('.chip');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.media'));
+  var emptyMsg = document.getElementById('emptyMsg');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var keyword = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var title = (item.getAttribute('data-title') || '').toLowerCase();
+      var text = item.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag) !== -1;
+      var keyOk = !keyword || title.indexOf(keyword) !== -1 || text.indexOf(keyword) !== -1;
+      var show = tagOk && keyOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // 搜索
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var kw = searchInput.value.trim();
+    if(!kw){
+      searchHint.classList.remove('on');
+      searchHint.textContent = '请输入片单关键词，例如“通勤”“纪录片”。';
+      return;
+    }
+    var matched = items.filter(function(i){ return i.style.display !== 'none'; }).length;
+    searchHint.classList.add('on');
+    searchHint.textContent = matched > 0
+      ? '已按关键词“' + kw + '”筛选出 ' + matched + ' 个片单。'
+      : '未找到与“' + kw + '”匹配的片单，可尝试切换标签。';
+  });
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+    if(!searchInput.value.trim()){ searchHint.textContent=''; searchHint.classList.remove('on'); }
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = '👍 喜欢 ' + n;
+      if(liked){ showToast('已点赞，感谢你的推荐'); }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏，稍后可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  // 复制链接 / 分享
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareTip').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: '一同看官网gtv', url: window.location.href }).catch(function(){});
+    } else {
+      showToast('可将链接分享给家人，一同规划本周片单');
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = q.nextElementSibling;
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  // 订阅表单
+  var subscribeForm = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subscribeForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com。';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，后续更新将发送至 ' + val + '，可随时退订。';
+    showToast('订阅成功，感谢关注一同看官网gtv');
+    subscribeForm.reset();
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // 导航高亮跟随滚动
+  var sections = ['features','playlist','multi','guide','faq','contact'];
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          mainNav.querySelectorAll('a').forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
